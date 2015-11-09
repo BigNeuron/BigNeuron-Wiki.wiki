@@ -15,29 +15,29 @@ The bench-test results will be produced using some of the fastest supercomputers
 #Major Results
 The major results of BigNeuron will include:
 
-a worldwide community-oriented and large single neuron morphology database,
-a large set of open-source, community-based novel tools for neuroscience studies,
-a standardized protocol and resource for any future scientists to study and reconstruct neuron morphology, and
-a rich library of morphology feature definitions and algorithms to provide the basis of quality metrics and classification.
+* a worldwide community-oriented and large single neuron morphology database,
+* a large set of open-source, community-based novel tools for neuroscience studies,
+* a standardized protocol and resource for any future scientists to study and reconstruct neuron morphology, and
+* a rich library of morphology feature definitions and algorithms to provide the basis of quality metrics and classification.
 
 
 
 #Sponsors
-Allen Institute for Brain Science, USA
-Janelia Research Campus, HHMI, USA
-Oak Ridge National Laboratory, USA
-Lawrence Berkeley National Laboratory, USA
-Human Brain Project, Europe
-Wellcome Trust, UK
-University of Cambridge, UK
-International Neuroinformatics Coordinating Facility (INCF)
-NeuroMorpho.org/George Mason University, USA
-FlyCircuit.org/National Tsing Hua University, Taiwan
-Beijing University of Technology, China
-Broad Institute, USA
-Erasmus University Medical Center, Netherlands
-Columbia University, USA
-Imperial College London, UK
+* Allen Institute for Brain Science, USA
+* Janelia Research Campus, HHMI, USA
+* Oak Ridge National Laboratory, USA
+* Lawrence Berkeley National Laboratory, USA
+* Human Brain Project, Europe
+* Wellcome Trust, UK
+* University of Cambridge, UK
+* International Neuroinformatics Coordinating Facility (INCF)
+* NeuroMorpho.org/George Mason University, USA
+* FlyCircuit.org/National Tsing Hua University, Taiwan
+* Beijing University of Technology, China
+* Broad Institute, USA
+* Erasmus University Medical Center, Netherlands
+* Columbia University, USA
+* Imperial College London, UK
 
 
 
