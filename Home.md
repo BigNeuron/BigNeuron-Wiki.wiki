@@ -1,3 +1,4 @@
+http://bigneuron.org
 http://alleninstitute.org/bigneuron/about/
 
 #Key Concept
@@ -36,10 +37,6 @@ Broad Institute, USA
 Erasmus University Medical Center, Netherlands
 Columbia University, USA
 Imperial College London, UK
-
-
-#Major Participants and Contributors To Date
-Hanchuan Peng (Allen Institute), Giorgio Ascoli (GMU), Erik Meijering (Erasmus, Netherlands), Michael Hawrylycz (Allen Institute), Arvind Ramanathan (ORNL), Zhi Zhou (Allen Institute), Fuhui Long (Allen Institute), Ting Zhao (Janelia), Giorgia Tourassi (ORNL), Jack Wells (ORNL), Prabhat (LBNL), Kristofer Bouchard (LBNL), Ning Zhong (Maebashi Tech, Japan; WICI/BJUT, China), Jian Yang (WICI/BJUT, China), Zhijiang Wan (Maebashi Tech, Japan; WICI/BJUT, China), Tianming Liu (UGA), Tom W. Cai (University of Sydney, Australia), Li Cheng (A*Star, Singapore), Jie Zhou (NIU), Badri Roysam (University of Houston), Shaoqun Zeng (Huazhong Tech, China), Paloma T. Gonzalez-Bellido (University of Cambridge), Leila Muresan (Cambridge, CAIC), Rachel Wong (University of Washington), Bing Ye (University of Michigan), Kei Ito (University of Tokyo, Japan), Jinhyun Kim (Korea), Greg Jefferies (Cambridge), Edwin Rubel (University of Washington), Hollis Cline (Scripps), Anne Carpenter (Broad), Jane Roskams (Allen Institute), Chinh Dang (Allen Institute), Stefan Mihalas (Allen Institute), Hongkui Zeng (Allen Institute), Ed Lein (Allen Institute), Rafael Yuste (Columbia University), Ann-Shyn Chiang (Taiwan), John Isaac (Wellcome Trust), Nelson Spruston (Janelia), Sean Hill (HBP), Christof Koch (Allen Institute), Gerry Rubin (Janelia), Allan Jones (Allen Institute), and the BigNeuron Consortium.
 
 
 
