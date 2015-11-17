@@ -7,9 +7,6 @@ Due to the varying properties of different image datasets contributed worldwide,
 * Brainbow color separation: For brainbow data, we apply the "neuron_color_separator" plugin of Vaa3D to extract single neurons and save each of them into a separate file for reconstruction.
 * Color inversion: If the raw image has higher-intensity correspond to weak signal and low-intensity correspond to strong signal, such as some typical bright-field images, the image intensity will be inverted for reconstruction.
 * Gaussian smoothing: If the raw image has clear unevenness, or "gaps", in the signal along neurite, one simple way to fill such gaps by running a Gaussian smoothing before reconstruction. Typically we use 7x7x5 or similar Gaussian kernels. This is done by invoking the "image_filters/Gaussian_Filter" plugin in Vaa3D.
-* Anisotropic
-
-Reconstruction visualization will be supported by Vaa3D. The sorted SWC format reconstruction may also be loaded and visualized in Matlab, CVAPP, neuTube, and many other tools.
-● Vaa3D includes a neuron tiling plugin to display many neurons side by side, or on top of each other, thus facilitating comparison of multiple morphologies.
-● Vaa3D includes a neuron global feature tool to calculate L-Measure morphological metrics for any reconstruction(s), as well as a “neuron distance” to compute the spatial divergence of two or more neurons.
-● The choice of image visualization tools for bench-test datasets will be up to the participating group and include any multi-dimensional data visualizer such as Vaa3D, ImageJ/Fiji, Imaris, etc. Visualization of raw image datasets is not a primary goal of this project and should not be a limiting factor or concern.
+* Anisotropic filtering: Anisotropic filtering is able to enhance the signal along neurite while suppress noises. This is useful for filling gaps for spatially uneven intensity. Many times this produce a better filtering result than Gaussian smoothing. This is done by using one of the few options in the "image_filter/anisotropic_filters" plugins in Vaa3D.
+* Median filtering: Useful to remove some noise. This can be done by invoking Vaa3D's "image_filters/median_filter" plugin.
+* Gray-scale distance transform: Useful to highlight the centerline of neurite and overcome the skewness of signal in many cases. This can be done by invoking Vaa3D's "image_filters/Grayscale_Image_Distance_Transform" plugin.
