@@ -4,7 +4,7 @@
 #Key Concept
 [BigNeuron](http://bigneuron.org) is a community effort to define and advance state-of-the-art of single neuron reconstruction: an essential unsolved challenge in brain science.
 
-The project will both standardize the methods to generate high quality and consistent data, and mobilize the reconstruction community to generate interest in solving these complex and interesting algorithmic problems.
+The project will both standardize the neuron reconstruction methods to produce high quality and consistent 3D morphological reconstructions of neurons, and mobilize the reconstruction community to generate interest in solving these complex and interesting algorithmic problems. This project also produces the largest neuron reconstruction archive in the world.
 
 #How It Works
 BigNeuron will bench-test on a common open platform as many open-source, automated neuron reconstruction algorithms as possible, using very large scale, publicly available single 3D neuron image data sets acquired by several light microscopy methods.
@@ -38,20 +38,3 @@ The major results of BigNeuron will include:
 * Columbia University, USA
 * Imperial College London, UK
 
-
-
-Key Concept
-Sponsors
-Major Participants & Contributors
-Timeline
-
-About BigNeuron
-Key Concept
-BigNeuron is a community effort to define and advance state-of-the-art of single neuron reconstruction: an essential unsolved challenge in brain science.
-
-The project will both standardize the methods to generate high quality and consistent data, and mobilize the reconstruction community to generate interest in solving these complex and interesting algorithmic problems.
-
-How It Works
-BigNeuron will bench-test on a common open platform as many open-source, automated neuron reconstruction algorithms as possible, using very large scale, publicly available single 3D neuron image data sets acquired by several light microscopy methods.
-
-The bench-test results will be produced using some of the fastest supercomputers in the world and then compared and validated using multiple criteria carefully defined by the computational neuroscience community.
