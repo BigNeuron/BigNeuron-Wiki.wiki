@@ -47,5 +47,23 @@ Consensus skeleton:
 
 
 
+## Data Consumption Discussion: How to make the BigNeuron data available for neuroscience applications
+
+# In reconstructions it would be good to encode intrinsic tree properties  
+Most software lacks the context of a neuron (e.g., pial surface, layers, etc)
+Need the staining for the background
+
+Q. In Neurolucida they encode metadata in the output file, but how can this be done in swc?
+A. Possibly a second, associated file can include this
+
+#  Another challenge is to compare different species?  
+e.g., How do pyramidal neurons from a rat compare to those from a mouse or a human?
+A bottlleneck is that we don't have many cells from human; but the species share a relationship and we could create a breakdown into cell types, e.g., ChC. This could be a major biology paper focussing on cross species comparison. 
+
+Can we relate cell types from two species that are evolutionarily distant? And to what extent?
+
+
+
+
 
  
