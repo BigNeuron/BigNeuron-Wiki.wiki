@@ -83,6 +83,15 @@ Q. How can one tell to which neuron each tree belongs if there are several neuro
 
 
 
+# Data distribution
+* 1.6 million reconstructions, 500GB (5 million downloads from neuromorpho.com)
+* estimate traffic to the data website?
+* 50 TB images (will not release images for Phase1)
+* meta data: a)PSF, image modality, lab, resolution...  from data contributors; b) analysis, relationship
+* visualization ( compare multiple neurons)
+* run simple tools for analysis
+* representative images should be distributed ( silver datasets)
+
 
 
 
