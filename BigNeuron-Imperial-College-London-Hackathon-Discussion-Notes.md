@@ -49,18 +49,38 @@ Consensus skeleton:
 
 ## Data Consumption Discussion: How to make the BigNeuron data available for neuroscience applications
 
-# In reconstructions it would be good to encode intrinsic tree properties  
+1) In reconstructions it would be good to encode intrinsic tree properties  
 Most software lacks the context of a neuron (e.g., pial surface, layers, etc)
 Need the staining for the background
 
 Q. In Neurolucida they encode metadata in the output file, but how can this be done in swc?
 A. Possibly a second, associated file can include this
 
-#  Another challenge is to compare different species?  
+2) Another challenge is to compare different species?  
+For clearly-defined cell types, e.g., ChC, PCs, it would be nice to compare statistics of their morphologies and relate it to their evolutionary position.
+
 e.g., How do pyramidal neurons from a rat compare to those from a mouse or a human?
-A bottlleneck is that we don't have many cells from human; but the species share a relationship and we could create a breakdown into cell types, e.g., ChC. This could be a major biology paper focussing on cross species comparison. 
+
+Problem. Even two animals of the same type show statistical differences between their neurons, 
+
+This could be a major biology paper focussing on cross species comparison. 
 
 Can we relate cell types from two species that are evolutionarily distant? And to what extent?
+
+For ill-defined cell types, we have to use rough categories and try to observe differences at single cell or network level. For mammalian data we already have this is hard, but for fruit-fly we probably have the ability to do this. 
+
+
+The Data_contribution_summary document lists the contributors of the data.
+
+NB. U Washington provides zebrafish cells from both larva and adult.
+
+
+
+Why are insect brains structured so differently from mammalian ones?
+To answer this we need much more data, and BigNeuron may provide the data needed to address questions what is the role of the structure or anatomy of the brain?
+BlastNeuron provides many features for studying and viewing neurons.
+
+Q. Can BlastNeuron analyse swc files that contain two or more cells and locate synapses.
 
 
 
