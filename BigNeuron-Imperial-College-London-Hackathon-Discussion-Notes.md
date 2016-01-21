@@ -49,14 +49,14 @@ Consensus skeleton:
 
 ## Data Consumption Discussion: How to make the BigNeuron data available for neuroscience applications
 
-1) In reconstructions it would be good to encode intrinsic tree properties  
+* In reconstructions it would be good to encode intrinsic tree properties  
 Most software lacks the context of a neuron (e.g., pial surface, layers, etc)
 Need the staining for the background
 
 Q. In Neurolucida they encode metadata in the output file, but how can this be done in swc?
 A. Possibly a second, associated file can include this
 
-2) Another challenge is to compare different species?  
+* Another challenge is to compare different species?  
 For clearly-defined cell types, e.g., ChC, PCs, it would be nice to compare statistics of their morphologies and relate it to their evolutionary position.
 
 e.g., How do pyramidal neurons from a rat compare to those from a mouse or a human?
@@ -70,13 +70,13 @@ Can we relate cell types from two species that are evolutionarily distant? And t
 For ill-defined cell types, we have to use rough categories and try to observe differences at single cell or network level. For mammalian data we already have this is hard, but for fruit-fly we probably have the ability to do this. 
 
 
-The Data_contribution_summary document lists the contributors of the data.
+* The Data_contribution_summary document lists the contributors of the data.
 
 NB. U Washington provides zebrafish cells from both larva and adult.
 
 
 
-Why are insect brains structured so differently from mammalian ones?
+* Why are insect brains structured so differently from mammalian ones?
 To answer this we need much more data, and BigNeuron may provide the data needed to address questions what is the role of the structure or anatomy of the brain?
 BlastNeuron provides many features for studying and viewing neurons.
 
