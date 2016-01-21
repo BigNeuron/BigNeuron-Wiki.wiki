@@ -33,7 +33,7 @@ The metadata of the respective image file(s) are also provided if possible, eith
 These datasets have been created with the intention to facilitate the fine-tuning of the ported neuron reconstruction algorithms in the BigNeuron projects. It can also be used for other purposes of neuron reconstruction studies.  
 
 
-The use of these data presented here is constrained by the Rules to Participate the BigNeuron project, as documented at the BigNeuron website http://alleninstitute.org/bigneuron/terms-conditions/ .
+The use of these data presented here is constrained by the Rules to Participate the BigNeuron project, as documented at the BigNeuron website http://alleninstitute.org/bigneuron/terms/.
 
 
 
