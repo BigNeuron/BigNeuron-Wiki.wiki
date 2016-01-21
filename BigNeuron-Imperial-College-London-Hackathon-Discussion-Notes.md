@@ -1,9 +1,21 @@
 Qualitative assessment on the distance comparison:
-* break down to different labs, cells, microscopies 
+* break down to different
+* *     labs
+* *     model organism
+* *     cells
+* *     microscopies
+* *     staining (any meta data)
+* *     image quality
+
+Assessment of underlying algorithms:
+* get insight into why particular methods rank higher than others (per metric, organism, etc...)
+* can we categorize methods (or eventually modularize them)?
+* can we get ideas/pointers for future method development based on this?
 
 New Metrics :
 * topology
-* L-measure 
+* L-measure
+* Sholl analysis
 * regional info is important for clustering: Landmarks (pia surface, soma location relative to pia)
 * how fragmented ( # subtrees)
 * dendrogram matching
@@ -14,6 +26,8 @@ Simulate images for testing:
 * differences between real imaging data
 * how the results vary according to:
          SNR/cell types/background noise ( extracted from real background)/imperfect staining/PSF/artifacts
+
+Other ways to generate "ground truth" (in addition to manual annotation and computer simulation)
 
 SWC format :
 *  document swc possibilities for this project:
