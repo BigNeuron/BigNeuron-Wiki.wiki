@@ -7,6 +7,9 @@ Qualitative assessment on the distance comparison:
 * *     staining (any meta data)
 * *     image quality
 
+Provide detailed analysis sheet and provide feedback to data contributors to improve their own data generation techniques
+
+
 Assessment of underlying algorithms:
 * get insight into why particular methods rank higher than others (per metric, organism, etc...)
 * can we categorize methods (or eventually modularize them)?
