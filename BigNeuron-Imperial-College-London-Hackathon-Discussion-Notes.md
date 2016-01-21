@@ -70,13 +70,23 @@ Problem. Even two animals of the same type show statistical differences between 
 
 ** NB. U Washington provides zebrafish cells from both larva and adult.
 
-
-
 * Why are insect brains structured so differently from mammalian ones?
 To answer this we need much more data, and BigNeuron may provide the data needed to address questions what is the role of the structure or anatomy of the brain?
-BlastNeuron provides many features for studying and viewing neurons.
 
-Q. Can BlastNeuron analyse swc files that contain two or more cells and locate synapses.
+BlastNeuron provides many features for studying and viewing neurons (see Y Wan et al., Neuroinform (2015) 13:487–499). It provides a rapid search of the morphology database and returns neurons whose shapes are similar to the queried neuron. It performs a global comparison followed by a comparison of local features. If the neurites in a neuron are perturbed (e..g, by bending or rotating them), BlastNeuron can still identify them as similar.
+
+Q. Can BlastNeuron analyse swc files that contain two or more cells and locate synapses?
+A. In principle yes, but the neurons have first to be sorted and two neurons will confuse this. Vaa3d can be used to do the sorting.
+
+Q. How can one tell to which neuron each tree belongs if there are several neurons in the file?
+
+
+
+
+
+
+
+
 
 
 
