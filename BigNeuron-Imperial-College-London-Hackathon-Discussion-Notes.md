@@ -96,8 +96,13 @@ Q. How can one tell to which neuron each tree belongs if there are several neuro
 
 
 # Demos
-Ajayrama: neuron distance to gold standard , for ranking neurons : heavily penalize anything that is too far  (> 5 voxels) away from gt 
-Przemyslaw: tubular graph ( sampling from tubularity map) ==> minimum spanning tree ==>  probability on the edges = >optimally pruning a minimum spanning tree     (steiner tree?)  github repo: CVLabVaa3DPlugins
+*Ajayrama: neuron distance to gold standard , for ranking neurons : heavily penalize anything that is too far  (> 5 voxels) away from gt 
+
+*Przemyslaw: tubular graph ( sampling from tubularity map) ==> minimum spanning tree ==>  probability on the edges = >optimally pruning a minimum spanning tree     (steiner tree?)  github repo: CVLabVaa3DPlugins
+
+*Julian, Lida, Eleftherios: NeuroM metrics ( section and segment based) on reconstructed SWCs.  Postprocesssed to comply with NeuroM SWC standards.
+
+*Alvar:  image profiling with gold standard reconstructions ( vaa3d plugin) on 77 images from the gold training subset. He found a lot of variation in the imaging qualities across labs. Certain labs also produce images with very large variation in those metrics.
 
 
 
