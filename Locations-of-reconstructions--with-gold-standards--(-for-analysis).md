@@ -3,7 +3,7 @@
 (image: 120111_05new_ch2.tif.v3dpbd has two neurons.)
 
 
-The reconstructions can be downloaded from:
+The reconstructions from 44 algorithms (including variations of algorithms)  can be downloaded from:
 
 [https://github.com/jefferis/gold_trainingsubset_79_all](https://github.com/jefferis/gold_trainingsubset_79_all)
 
