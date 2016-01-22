@@ -106,7 +106,7 @@ Q. How can one tell to which neuron each tree belongs if there are several neuro
 
 
 
-
+* Standards for algorithms developers: connected structures
 
 
  
