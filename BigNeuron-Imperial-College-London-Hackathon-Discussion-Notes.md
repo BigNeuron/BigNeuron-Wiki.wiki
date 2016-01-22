@@ -95,6 +95,9 @@ Q. How can one tell to which neuron each tree belongs if there are several neuro
 
 
 
+# Demos
+Ajayrama: neuron distance to gold standard , for ranking neurons : heavily penalize anything that is too far  (> 5 voxels) away from gt 
+Przemyslaw: tubular graph ( sampling from tubularity map) ==> minimum spanning tree ==>  probability on the edges = >optimally pruning a minimum spanning tree     (steiner tree?)  github repo: CVLabVaa3DPlugins
 
 
 
