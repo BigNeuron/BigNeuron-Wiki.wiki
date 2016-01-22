@@ -104,6 +104,7 @@ Q. How can one tell to which neuron each tree belongs if there are several neuro
 
 * Alvar:  image profiling with gold standard reconstructions ( vaa3d plugin) on 77 images from the gold training subset. He found a lot of variation in the imaging qualities across labs. Certain labs also produce images with very large variation in those metrics.
 
+
 * Julian: reconstruction quality standards for algorithms developers: connected structures are critical
 
 
