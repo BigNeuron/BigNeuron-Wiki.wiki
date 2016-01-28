@@ -2,11 +2,11 @@
 
 Vaa3D 3.1+ was used for the bench testing.
 
-# Train Image Data
+# Training Image Data
 
-We are sharing with you roughly half of the randomly chosen gold standard datasets as the "training sets" for fine-tuning your algorithms or training your classifiers (if your methods are machine-learning-based). (The other half will be used as "testing sets" for some quantitative investigation later)
+We are sharing with you roughly half of the randomly chosen gold standard datasets as the "training sets" (called Gold166) for fine-tuning your algorithms or training your classifiers (if your methods are machine-learning-based). (The other half will be used as "testing sets" for some quantitative investigation later)
 
-The training datasets can be downloaded from
+The Gold166 training datasets can be downloaded from
 
 https://www.dropbox.com/sh/c7tttjv0vicgdo5/AADma_T9New3uGcIA6ofEpWZa?dl=0
 
