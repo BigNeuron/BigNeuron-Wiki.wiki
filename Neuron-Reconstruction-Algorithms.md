@@ -359,3 +359,27 @@ Special library dependency: NO
 Available for platforms: Windows, Mac, and Linux
 
 Publication(s): Yang, J., Gonzalez-Bellido, P.T. and Peng, H. (2013) A distance-field based automatic neuron tracing method, BMC bioinformatics, 14, 93.
+
+### (30) SmartTracing 
+
+Source code location: 
+
+Output reconstruction suffix: *_smartTracing.swc
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s): Chen et al, (2015) Brain informatics.
+
+### (31) TReMAP
+
+Source code location: 
+
+Output reconstruction suffix: *_XY_3D_TreMap.swc
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s): Zhou, et al, (2015) NeuroInformatics.
