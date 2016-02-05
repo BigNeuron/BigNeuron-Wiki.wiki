@@ -32,87 +32,89 @@ Publication(s): Peng, H., Long, F. and Myers, G. (2011) Automatic 3D neuron trac
 
 ### (3) Advantra
 
-Source code location:
+Source code location: /vaa3d_tools/bigneuron_ported/miroslav_r/Advantra
 
-Output reconstruction suffix:
+Output reconstruction suffix: *_Advantra.swc
 
 Special library dependency: NO
 
 Available for platforms: Windows, Mac, and Linux
 
-Publication(s):
+Publication(s): NA
 
 ### (4) Axis Analyzer
 
-Source code location:
+Source code location: /vaa3d_tools/bigneuron_ported/jiezhou/recon_3d_thin_v1
 
-Output reconstruction suffix:
+Output reconstruction suffix: *_axis_analyzer.swc
 
 Special library dependency: NO
 
 Available for platforms: Windows, Mac, and Linux
 
-Publication(s):
+Publication(s): NA
 
 ### (5) BJUT Fast Marching Spanning Tree
 
-Source code location:
+Source code location: /vaa3d_tools/bigneuron_ported/zhijiang_zn_bjut/fastmarching_spanningtree_vaa3d
 
-Output reconstruction suffix:
+Output reconstruction suffix: *_fastmarching_spanningtree.swc
 
 Special library dependency: NO
 
 Available for platforms: Windows, Mac, and Linux
 
-Publication(s):
+Publication(s): NA
 
 ### (6) BJUT MST: Mean-shift seeds
 
-Source code location:
+Source code location: /vaa3d_tools/bigneuron_ported/zhijiang_zn_bjut/MeanshiftSpanningtree
 
-Output reconstruction suffix:
+Output reconstruction suffix: *_meanshift.swc
 
 Special library dependency: NO
 
 Available for platforms: Windows, Mac, and Linux
 
-Publication(s):
+Publication(s): NA
 
 ### (7) ENT
 
-Source code location:
+Source code location: /vaa3d_tools/bigneuron_ported/chingwei/ENT
 
-Output reconstruction suffix:
+Output reconstruction suffix: *_ENT.swc
 
 Special library dependency: NO
 
 Available for platforms: Windows, Mac, and Linux
 
-Publication(s):
+Publication(s): NA
 
 ### (8) EPFL center line + Allen MST
 
-Source code location:
+Source code location: /vaa3d_tools/bigneuron_ported/AmosSironi_PrzemyslawGlowacki/RegMST_tracing_plugin
 
-Output reconstruction suffix:
+Output reconstruction suffix: *_tubularity_model_S.v3draw_MST_Tracing_Ws_21_th_170.swc
 
 Special library dependency: NO
 
 Available for platforms: Windows, Mac, and Linux
 
-Publication(s):
+Publication(s): NA
 
 ### (9) FarSight Snake
 
-Source code location:
+Source code location: /vaa3d_tools/hackathon/zhi/snake_tracing
 
-Output reconstruction suffix:
+Output reconstruction suffix: *_snake.swc
 
-Special library dependency: NO
+Special library dependency: ITK static library
 
-Available for platforms: Windows, Mac, and Linux
+Available for platforms: Mac, and Linux
 
-Publication(s):
+Comments: Follow the instruction in the README file
+
+Publication(s): DIADEM-Farsight paper (to be added)
 
 ### (10) LCMBoost (Multiscale Enhanced)
 
