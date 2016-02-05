@@ -252,21 +252,21 @@ Comment: Follow the instruction in the README file
 
 ### (21) NTUST Ensemble Basic
 
-Source code location:
+Source code location: /vaa3d_tools/bigneuron_ported/chingwei/EnsembleNeuronTracer
 
-Output reconstruction suffix:
+Output reconstruction suffix: *_EnsembleNeuronTracerBasic.swc
 
 Special library dependency: NO
 
 Available for platforms: Windows, Mac, and Linux
 
-Publication(s):
+Publication(s): NA
 
 ### (22) NTUST Ensemble V1
 
 Source code location:
 
-Output reconstruction suffix:
+Output reconstruction suffix: 
 
 Special library dependency: NO
 
@@ -276,27 +276,27 @@ Publication(s):
 
 ### (23) NTUST Ensemble V2N
 
-Source code location:
+Source code location: /vaa3d_tools/bigneuron_ported/chingwei/EnsembleNeuronTracerV2n
 
-Output reconstruction suffix:
+Output reconstruction suffix: *_EnsembleNeuronTracerV2n.swc
 
 Special library dependency: NO
 
 Available for platforms: Windows, Mac, and Linux
 
-Publication(s):
+Publication(s): NA
 
 ### (24) NTUST Ensemble V2S
 
-Source code location:
+Source code location: /vaa3d_tools/bigneuron_ported/chingwei/EnsembleNeuronTracerV2s
 
-Output reconstruction suffix:
+Output reconstruction suffix: *_EnsembleNeuronTracerV2s.swc
 
 Special library dependency: NO
 
 Available for platforms: Windows, Mac, and Linux
 
-Publication(s):
+Publication(s): NA
 
 ### (25) PSF
 
@@ -312,60 +312,62 @@ Publication(s): Bas, E., & Erdogmus, D. (2011). Principal curves as skeletons of
 
 ### (26) PYZH (Matlab)
 
-Source code location:
+Source code location: /vaa3d_tools/bigneuron_ported/pengyu_zhihao/3DTraceSWC/ 
 
-Output reconstruction suffix:
+Output reconstruction suffix: *_pyzh.swc
 
-Special library dependency: NO
+Special library dependency: Needs MCR (Matlab Compiler Runtime)
 
 Available for platforms: Windows, Mac, and Linux
 
-Publication(s):
+Publication(s): NA
 
 ### (27) Rivulet
 
-Source code location:
+Source code location: /vaa3d_tools/bigneuron_ported/siqi/rivuletv3d
 
-Output reconstruction suffix:
+Output reconstruction suffix: *_Rivulet.swc
 
 Special library dependency: NO
 
-Available for platforms: Windows, Mac, and Linux
+Available for platforms: Linux
 
-Publication(s):
+Publication(s): Liu, S. (2016) ISBI'2016. (in press)
+
+Comments: On CentOS, it needs gcc 4.8.x to build
 
 ### (28) SimpleTracing: DFS
 
-Source code location:
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/neurontracing_simpletracing
 
-Output reconstruction suffix:
+Output reconstruction suffix: *_simple.swc
 
 Special library dependency: NO
 
 Available for platforms: Windows, Mac, and Linux
 
-Publication(s):
+Publication(s): Yang, J., Gonzalez-Bellido, P.T. and Peng, H. (2013) A distance-field based automatic neuron tracing method, BMC bioinformatics, 14, 93.
 
 ### (29) SimpleTracing: DT fields
 
-Source code location:
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/neurontracing_simpletracing
 
-Output reconstruction suffix:
+Output reconstruction suffix: *_Rollerball.swc
 
 Special library dependency: NO
 
 Available for platforms: Windows, Mac, and Linux
 
-Publication(s):
+Publication(s): Yang, J., Gonzalez-Bellido, P.T. and Peng, H. (2013) A distance-field based automatic neuron tracing method, BMC bioinformatics, 14, 93.
 
 ### (30) SimpleTracing: ray tracer
 
-Source code location:
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/neurontracing_simpletracing
 
-Output reconstruction suffix:
+Output reconstruction suffix: *_Rayshooting.swc
 
 Special library dependency: NO
 
 Available for platforms: Windows, Mac, and Linux
 
-Publication(s):
+Publication(s): Yang, J., Gonzalez-Bellido, P.T. and Peng, H. (2013) A distance-field based automatic neuron tracing method, BMC bioinformatics, 14, 93.
