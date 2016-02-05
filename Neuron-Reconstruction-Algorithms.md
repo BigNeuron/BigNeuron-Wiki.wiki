@@ -114,19 +114,19 @@ Available for platforms: Mac, and Linux
 
 Comments: Follow the instruction in the README file
 
-Publication(s): DIADEM-Farsight paper (to be added)
+Publication(s): Narayanaswamy, A., Wang, Y., & Roysam, B. (2011). 3-D image pre-processing algorithms for improved automated tracing of neuronal arbors. Neuroinformatics, 9(2-3): 219-231. 
 
 ### (10) LCMBoost (Multiscale Enhanced)
 
-Source code location:
+Source code location: /vaa3d_tools/bigneuron_ported/LinGU/LCM_boost
 
-Output reconstruction suffix:
+Output reconstruction suffix: *_LCMboost.swc
 
-Special library dependency: NO
+Special library dependency: "Need shared libraies under /vaa3d_tools/bigneuron_ported/LinGU/LCM_boost/lib_centos, including libopencv_core.so, libopencv_core.so.3.0.0, libopencv_imgproc.so.3.0, libopencv_ml.so, libopencv_ml.so.3.0.0, libopencv_core.so.3.0, libopencv_imgproc.so, libopencv_imgproc.so.3.0.0, libopencv_ml.so.3.0
 
-Available for platforms: Windows, Mac, and Linux
+Available for platforms: Linux
 
-Publication(s):
+Publication(s): (under review)
 
 ### (11) LCMBoost (Reg)
 
@@ -138,7 +138,7 @@ Special library dependency: NO
 
 Available for platforms: Windows, Mac, and Linux
 
-Publication(s):
+Publication(s): (under review)
 
 ### (12) MOST ray tracer
 
@@ -154,99 +154,101 @@ Publication(s): Wu, J., et al. (2014) 3D BrainCV: Simultaneous visualization and
 
 ### (13) MST: simple
 
-Source code location:
+Source code location: /vaa3d_tools/hackathon/zhi/neurontracing_mst
 
-Output reconstruction suffix:
+Output reconstruction suffix: *_MST_Tracing.swc
 
 Special library dependency: NO
 
-Available for platforms: Windows, Mac, and Linux
+Available for platforms: Mac, and Linux
 
-Publication(s):
+Publication(s): NA
 
 ### (14) nctuTW
 
-Source code location:
+Source code location: /vaa3d_tools/bigneuron_ported/ytc/nctuTW
 
-Output reconstruction suffix:
+Output reconstruction suffix: *_nctuTW.swc
 
 Special library dependency: NO
 
-Available for platforms: Windows, Mac, and Linux
+Available for platforms: Mac, and Linux
 
-Publication(s):
+Publication(s): Lee, P. C., Chuang, C. C., Chiang, A. S., & Ching, Y. T. (2012). High-throughput computer method for 3d neuronal structure reconstruction from the image stack of the Drosophila brain and its applications. PLoS Comput Biol, 8(9), e1002658.
 
 ### (15) nctuTW_GD
 
-Source code location:
+Source code location: /vaa3d_tools/bigneuron_ported/ytc/nctuTW_tips
 
-Output reconstruction suffix:
+Output reconstruction suffix: *_nctuTW_GD.swc
 
 Special library dependency: NO
 
-Available for platforms: Windows, Mac, and Linux
+Available for platforms: Mac, and Linux
 
-Publication(s):
+Publication(s): NA
 
 ### (16) NeuronChaser
 
-Source code location:
+Source code location: /vaa3d_tools/bigneuron_ported/miroslav_r/NeuronChaser
 
-Output reconstruction suffix:
+Output reconstruction suffix: *_NeuronChaser.swc
 
 Special library dependency: NO
 
-Available for platforms: Windows, Mac, and Linux
+Available for platforms: Linux
 
-Publication(s):
+Publication(s): NA
 
 ### (17) NeuronGPS
 
-Source code location:
+Source code location: /vaa3d_tools/bigneuron_ported/zhouhang_hust/NeuroGPSTree
 
-Output reconstruction suffix:
+Output reconstruction suffix: *_NeuroGPSTree.swc
 
 Special library dependency: NO
 
-Available for platforms: Windows, Mac, and Linux
+Available for platforms: Mac, and Linux
 
-Publication(s):
+Publication(s): Quan, T., Zhou, H., Li, J., Li, S., Li, A., Li, Y., ... & Zeng, S. (2016). NeuroGPS-Tree: automatic reconstruction of large-scale neuronal populations with dense neurites. Nature methods, 13(1), 51-54.
 
 ### (18) NeuroStalker
 
-Source code location:
+Source code location: /vaa3d_tools/bigneuron_ported/siqi/stalker_v3d
 
-Output reconstruction suffix:
+Output reconstruction suffix: *_NeuroStalker.swc
 
-Special library dependency: NO
+Special library dependency: ITK static library
 
-Available for platforms: Windows, Mac, and Linux
+Available for platforms: Mac, and Linux
 
-Publication(s):
+Publication(s): NA
 
 ### (19) NeuTu
 
-Source code location:
+Source code location: /vaa3d_tools/bigneuron_ported/ting_dezhe/neutu_autotrace
 
-Output reconstruction suffix:
+Output reconstruction suffix: *_neutu_autotrace.swc
 
 Special library dependency: NO
 
-Available for platforms: Windows, Mac, and Linux
+Available for platforms: Mac, and Linux
 
-Publication(s):
+Publication(s): NA
 
 ### (20) neuTube
 
-Source code location:
+Source code location: /vaa3d_tools/hackathon/ting_neutube/neutube_v2
 
-Output reconstruction suffix:
+Output reconstruction suffix: *_neutube.swc
 
-Special library dependency: NO
+Special library dependency: Need shared libraies: /v3d_external/v3d_main/common_lib/lib/libneurolabi_debug.so, /vaa3d_tools/released_plugins/v3d_plugins/neurontracing_neutube/src_neutube/neurolabi/lib/fftw3/lib/libfftw3f.so,  /vaa3d_tools/released_plugins/v3d_plugins/neurontracing_neutube/src_neutube/neurolabi/lib/fftw3/lib/libfftw3.so, /vaa3d_tools/released_plugins/v3d_plugins/neurontracing_neutube/src_neutube/neurolabi/lib/xml/lib/libxml2.so
 
-Available for platforms: Windows, Mac, and Linux
+Available for platforms: Mac, and Linux
 
-Publication(s):
+Publication(s): Zhao, T., Xie, J., Amat, F., Clack, N., Ahammad, P., Peng, H., Long, F., & Myers, E. (2011). Automated reconstruction of neuronal morphology based on local geometrical and global structural models. Neuroinformatics, 9(2-3): 247-261. 
+
+Comment: Follow the instruction in the README file
 
 ### (21) NTUST Ensemble Basic
 
@@ -300,13 +302,13 @@ Publication(s):
 
 Source code location:
 
-Output reconstruction suffix:
+Output reconstruction suffix: *.swc
 
 Special library dependency: NO
 
-Available for platforms: Windows, Mac, and Linux
+Available for platforms: Currently unavailable for release due to extremely slow running speed. 
 
-Publication(s):
+Publication(s): Bas, E., & Erdogmus, D. (2011). Principal curves as skeletons of tubular objects: locally characterizing the structures of axons. Neuroinformatics, 9(2-3): 181-191. 
 
 ### (26) PYZH (Matlab)
 
