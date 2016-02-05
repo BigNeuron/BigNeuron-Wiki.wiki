@@ -6,19 +6,7 @@ All of the neuron tracing software can be downloaded from the latest binary rele
 
 ## list of ported tracing algorithms and their metadata
 
-### (1) All-path-pruning 1 (bottom-up pruning)
-
-Source code location: /vaa3d_tools/released_plugins/v3d_plugins/neurontracing_vn2
-
-Output reconstruction suffix: *_app1.swc
-
-Special library dependency: NO
-
-Available for platforms: Windows, Mac, and Linux
-
-Publication(s): Peng, H., Long, F. and Myers, G. (2011) Automatic 3D neuron tracing using all-path pruning, Bioinformatics, 27, i239-i247.
-
-### (2) All-path-pruning 2 (top-down pruning)
+### (1) APP2
 
 Source code location: /vaa3d_tools/released_plugins/v3d_plugins/neurontracing_vn2
 
@@ -30,7 +18,127 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s): Xiao, H. and Peng, H. (2013) APP2: automatic tracing of 3D neuron morphology based on hierarchical pruning of a gray-weighted image distance-tree, Bioinformatics, 29, 1448-1454.
 
-### (3) MOST ray tracing
+### (2) APP1
+
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/neurontracing_vn2
+
+Output reconstruction suffix: *_app1.swc
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s): Peng, H., Long, F. and Myers, G. (2011) Automatic 3D neuron tracing using all-path pruning, Bioinformatics, 27, i239-i247.
+
+### (3) Advantra
+
+Source code location:
+
+Output reconstruction suffix:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s):
+
+### (4) Axis Analyzer
+
+Source code location:
+
+Output reconstruction suffix:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s):
+
+### (5) BJUT Fast Marching Spanning Tree
+
+Source code location:
+
+Output reconstruction suffix:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s):
+
+### (6) BJUT MST: Mean-shift seeds
+
+Source code location:
+
+Output reconstruction suffix:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s):
+
+### (7) ENT
+
+Source code location:
+
+Output reconstruction suffix:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s):
+
+### (8) EPFL center line + Allen MST
+
+Source code location:
+
+Output reconstruction suffix:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s):
+
+### (9) FarSight Snake
+
+Source code location:
+
+Output reconstruction suffix:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s):
+
+### (10) LCMBoost (Multiscale Enhanced)
+
+Source code location:
+
+Output reconstruction suffix:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s):
+
+### (11) LCMBoost (Reg)
+
+Source code location:
+
+Output reconstruction suffix:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s):
+
+### (12) MOST ray tracer
 
 Source code location: /vaa3d_tools/released_plugins/v3d_plugins/neurontracing_MOST
 
@@ -42,7 +150,7 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s): Wu, J., et al. (2014) 3D BrainCV: Simultaneous visualization and analysis of cells and capillaries in a whole mouse brain with one-micron voxel resolution, NeuroImage, 87, 199-208.
 
-### (4) NeuTube
+### (13) MST: simple
 
 Source code location:
 
@@ -54,7 +162,7 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s):
 
-### (4) FarSight-Snake
+### (14) nctuTW
 
 Source code location:
 
@@ -66,7 +174,7 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s):
 
-### (5) SimpleTracing-dt
+### (15) nctuTW_GD
 
 Source code location:
 
@@ -78,7 +186,7 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s):
 
-### (6) Simple-RayCasting
+### (16) NeuronChaser
 
 Source code location:
 
@@ -90,7 +198,7 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s):
 
-### (7) Simple-RollingBall
+### (17) NeuronGPS
 
 Source code location:
 
@@ -102,7 +210,7 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s):
 
-### (8) TReMap
+### (18) NeuroStalker
 
 Source code location:
 
@@ -114,7 +222,7 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s):
 
-### (9) MST-Tracing
+### (19) NeuTu
 
 Source code location:
 
@@ -126,7 +234,7 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s):
 
-### (10) NeuronGPSTree(HUST)
+### (20) neuTube
 
 Source code location:
 
@@ -138,7 +246,7 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s):
 
-### fastmarching_spanningtree(BJUT)
+### (21) NTUST Ensemble Basic
 
 Source code location:
 
@@ -150,7 +258,7 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s):
 
-### MeanshiftSpanningtree(BJUT)
+### (22) NTUST Ensemble V1
 
 Source code location:
 
@@ -162,7 +270,7 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s):
 
-### CWlab_method1_version1(NTUST)
+### (23) NTUST Ensemble V2N
 
 Source code location:
 
@@ -174,7 +282,7 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s):
 
-### LCM_boost (A-STAR)
+### (24) NTUST Ensemble V2S
 
 Source code location:
 
@@ -186,7 +294,7 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s):
 
-### NeuroStalker (Sydney)
+### (25) PSF
 
 Source code location:
 
@@ -198,7 +306,7 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s):
 
-### nctuTW(NCTUTW)
+### (26) PYZH (Matlab)
 
 Source code location:
 
@@ -210,7 +318,7 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s):
 
-### GD_nctuTW (ALLEN + NCTUTW)
+### (27) Rivulet
 
 Source code location:
 
@@ -222,16 +330,38 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s):
 
-### 1. SimpleAxisAnalyzer (NIU)
-### 1. NeuronChaser(Erasmus)
-### 1. smartTrace (ALLEN)
-### 1. neutu_autotrace (Janelia + PSU)
-### 1. Advantra (Erasmus)
-### 1. RegMST (EPFL)
-### 1. EnsembleNeuronTracerBasic(NTUST)
-### 1. EnsembleNeuronTracerV2n(NTUST)
-### 1. EnsembleNeuronTracerV2s(NTUST)
-### 1. 3DTraceSWC(Brandeis)
-### 1. Rivulet(Sydney)
-### 1. ENT(NTUST)
-### 1. PSF (Erhan)
+### (28) SimpleTracing: DFS
+
+Source code location:
+
+Output reconstruction suffix:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s):
+
+### (29) SimpleTracing: DT fields
+
+Source code location:
+
+Output reconstruction suffix:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s):
+
+### (30) SimpleTracing: ray tracer
+
+Source code location:
+
+Output reconstruction suffix:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s):
