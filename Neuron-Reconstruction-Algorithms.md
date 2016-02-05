@@ -1,10 +1,10 @@
-# tracing algorithms
+# Tracing Algorithms
 
 Right now 52 implementations/variants of 30 methods (tracing algorithms) have been ported to BigNeuron. Excluding 8 variants that use machine learning to improve the performance of several algorithms, there are 44 implementations (called "algorithms" hereafter) used in bench testing for most of the BigNeuron image data. 
 
 All of the neuron tracing software can be downloaded from the latest binary release of [Vaa3D](http://vaa3d.org). Please check the [Vaa3D Github project page](https://github.com/vaa3d) for more information (the source code locations are documented below as well). Once you launch the software, the tracing methods are available in  from the "main menu -> Plugins -> Neuron Tracing menu". These methods can be executed from either GUI or command line. Due to the limitation of such dependency libraries for various tracing algorithms, the most complete set of tracing methods are available for Linux at this moment.
 
-## list of ported tracing algorithms and their metadata
+## List of ported tracing algorithms and their metadata
 
 ### (1) APP2
 
@@ -362,7 +362,7 @@ Publication(s): Yang, J., Gonzalez-Bellido, P.T. and Peng, H. (2013) A distance-
 
 ### (30) SmartTracing 
 
-Source code location: 
+Source code location: /vaa3d_tools/hackathon/hanbo/neurontracing_selfCorrect
 
 Output reconstruction suffix: *_smartTracing.swc
 
@@ -370,11 +370,11 @@ Special library dependency: NO
 
 Available for platforms: Windows, Mac, and Linux
 
-Publication(s): Chen et al, (2015) Brain informatics.
+Publication(s): Chen, H., Xiao, H., Liu, T., & Peng, H. (2015). SmartTracing: self-learning-based neuron reconstruction. Brain Informatics, 2(3), 135-144.
 
 ### (31) TReMAP
 
-Source code location: 
+Source code location: /vaa3d_tools/hackathon/zhi/neurontracing_mip
 
 Output reconstruction suffix: *_XY_3D_TreMap.swc
 
@@ -382,4 +382,4 @@ Special library dependency: NO
 
 Available for platforms: Windows, Mac, and Linux
 
-Publication(s): Zhou, et al, (2015) NeuroInformatics.
+Publication(s): Zhou, Z., Liu, X., Long, B., & Peng, H. (2016). TReMAP: Automatic 3D neuron reconstruction based on tracing, reverse mapping and assembling of 2D projections. Neuroinformatics, 14(1), 41-50.
