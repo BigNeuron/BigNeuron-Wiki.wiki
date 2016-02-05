@@ -18,15 +18,54 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s): Peng, H., Long, F. and Myers, G. (2011) Automatic 3D neuron tracing using all-path pruning, Bioinformatics, 27, i239-i247.
 
-1. All-path-pruning 2 (top-down pruning)
+### (2) All-path-pruning 2 (top-down pruning)
+
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/neurontracing_vn2
+
+Output reconstruction suffix: *_app2.swc
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s): Xiao, H. and Peng, H. (2013) APP2: automatic tracing of 3D neuron morphology based on hierarchical pruning of a gray-weighted image distance-tree, Bioinformatics, 29, 1448-1454.
+
+### (3) MOST ray tracing
+
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/neurontracing_MOST
+
+Output reconstruction suffix: *_MOST.swc
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s): Wu, J., et al. (2014) 3D BrainCV: Simultaneous visualization and analysis of cells and capillaries in a whole mouse brain with one-micron voxel resolution, NeuroImage, 87, 199-208.
+
+### (4) NeuTube
+
 Source code location:
+
 Output reconstruction suffix:
-Special library dependency:
-Available for platforms:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
 Publication(s):
 
-1. MOST ray tracing
-1. NeuTube
+
+Source code location:
+
+Output reconstruction suffix:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s):
+
+
 1. FarSight-Snake
 1. SimpleTracing-dt
 1. Simple-RayCasting
