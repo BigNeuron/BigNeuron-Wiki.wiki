@@ -54,6 +54,7 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s):
 
+### (4) FarSight-Snake
 
 Source code location:
 
@@ -65,31 +66,172 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s):
 
+### (5) SimpleTracing-dt
 
-1. FarSight-Snake
-1. SimpleTracing-dt
-1. Simple-RayCasting
-1. Simple-RollingBall
-1. TreMap
-1. MST-Tracing
-1. NeuronGPSTree(HUST)
-1. fastmarching_spanningtree(BJUT)
-1. MeanshiftSpanningtree(BJUT)
-1. CWlab_method1_version1(NTUST)
-1. LCM_boost (A-STAR)
-1. NeuroStalker (Sydney)
-1. nctuTW(NCTUTW)
-1. GD_nctuTW (ALLEN + NCTUTW)
-1. SimpleAxisAnalyzer (NIU)
-1. NeuronChaser(Erasmus)
-1. smartTrace (ALLEN)
-1. neutu_autotrace (Janelia + PSU)
-1. Advantra (Erasmus)
-1. RegMST (EPFL)
-1. EnsembleNeuronTracerBasic(NTUST)
-1. EnsembleNeuronTracerV2n(NTUST)
-1. EnsembleNeuronTracerV2s(NTUST)
-1. 3DTraceSWC(Brandeis)
-1. Rivulet(Sydney)
-1. ENT(NTUST)
-1. PSF (Erhan)
+Source code location:
+
+Output reconstruction suffix:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s):
+
+### (6) Simple-RayCasting
+
+Source code location:
+
+Output reconstruction suffix:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s):
+
+### (7) Simple-RollingBall
+
+Source code location:
+
+Output reconstruction suffix:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s):
+
+### (8) TReMap
+
+Source code location:
+
+Output reconstruction suffix:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s):
+
+### (9) MST-Tracing
+
+Source code location:
+
+Output reconstruction suffix:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s):
+
+### (10) NeuronGPSTree(HUST)
+
+Source code location:
+
+Output reconstruction suffix:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s):
+
+### fastmarching_spanningtree(BJUT)
+
+Source code location:
+
+Output reconstruction suffix:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s):
+
+### MeanshiftSpanningtree(BJUT)
+
+Source code location:
+
+Output reconstruction suffix:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s):
+
+### CWlab_method1_version1(NTUST)
+
+Source code location:
+
+Output reconstruction suffix:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s):
+
+### LCM_boost (A-STAR)
+
+Source code location:
+
+Output reconstruction suffix:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s):
+
+### NeuroStalker (Sydney)
+
+Source code location:
+
+Output reconstruction suffix:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s):
+
+### nctuTW(NCTUTW)
+
+Source code location:
+
+Output reconstruction suffix:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s):
+
+### GD_nctuTW (ALLEN + NCTUTW)
+
+Source code location:
+
+Output reconstruction suffix:
+
+Special library dependency: NO
+
+Available for platforms: Windows, Mac, and Linux
+
+Publication(s):
+
+### 1. SimpleAxisAnalyzer (NIU)
+### 1. NeuronChaser(Erasmus)
+### 1. smartTrace (ALLEN)
+### 1. neutu_autotrace (Janelia + PSU)
+### 1. Advantra (Erasmus)
+### 1. RegMST (EPFL)
+### 1. EnsembleNeuronTracerBasic(NTUST)
+### 1. EnsembleNeuronTracerV2n(NTUST)
+### 1. EnsembleNeuronTracerV2s(NTUST)
+### 1. 3DTraceSWC(Brandeis)
+### 1. Rivulet(Sydney)
+### 1. ENT(NTUST)
+### 1. PSF (Erhan)
