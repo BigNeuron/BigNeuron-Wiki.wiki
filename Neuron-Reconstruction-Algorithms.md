@@ -6,7 +6,7 @@ All of the neuron tracing software can be downloaded from the latest binary rele
 
 ## list of ported tracing algorithms and their metadata
 
-1. All-path-pruning 1 (bottom-up pruning)
+(1) All-path-pruning 1 (bottom-up pruning)
 Source code location: /vaa3d_tools/released_plugins/v3d_plugins/neurontracing_vn2
 Output reconstruction suffix: *_app1.swc
 Special library dependency: NO
