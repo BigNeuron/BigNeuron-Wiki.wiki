@@ -298,7 +298,7 @@ Available for platforms: Currently unavailable for release due to extremely slow
 
 Publication(s): Bas, E., & Erdogmus, D. (2011). Principal curves as skeletons of tubular objects: locally characterizing the structures of axons. Neuroinformatics, 9(2-3): 181-191. 
 
-### (27) PYZH (Matlab)
+### (25) PYZH (Matlab)
 
 Source code location: /vaa3d_tools/bigneuron_ported/pengyu_zhihao/3DTraceSWC/ 
 
@@ -310,7 +310,7 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s): NA
 
-### (28) Rivulet
+### (26) Rivulet
 
 Source code location: /vaa3d_tools/bigneuron_ported/siqi/rivuletv3d
 
@@ -324,7 +324,7 @@ Publication(s): Liu, S. (2016) ISBI'2016. (in press)
 
 Comments: On CentOS, it needs gcc 4.8.x to build
 
-### (29) SimpleTracing: DFS
+### (27) SimpleTracing: DFS
 
 Source code location: /vaa3d_tools/released_plugins/v3d_plugins/neurontracing_simpletracing
 
@@ -336,7 +336,7 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s): Yang, J., Gonzalez-Bellido, P.T. and Peng, H. (2013) A distance-field based automatic neuron tracing method, BMC bioinformatics, 14, 93.
 
-### (30) SimpleTracing: DT fields
+### (28) SimpleTracing: DT fields
 
 Source code location: /vaa3d_tools/released_plugins/v3d_plugins/neurontracing_simpletracing
 
@@ -348,7 +348,7 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s): Yang, J., Gonzalez-Bellido, P.T. and Peng, H. (2013) A distance-field based automatic neuron tracing method, BMC bioinformatics, 14, 93.
 
-### (31) SimpleTracing: ray tracer
+### (29) SimpleTracing: ray tracer
 
 Source code location: /vaa3d_tools/released_plugins/v3d_plugins/neurontracing_simpletracing
 
