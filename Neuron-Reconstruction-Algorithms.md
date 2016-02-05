@@ -7,7 +7,19 @@ All of the neuron tracing software can be downloaded from the latest binary rele
 ## list of ported tracing algorithms and their metadata
 
 1. All-path-pruning 1 (bottom-up pruning)
+Source code location:
+Output reconstruction suffix:
+Special library dependency:
+Available for platforms:
+Publication(s):
+
 1. All-path-pruning 2 (top-down pruning)
+Source code location:
+Output reconstruction suffix:
+Special library dependency:
+Available for platforms:
+Publication(s):
+
 1. MOST ray tracing
 1. NeuTube
 1. FarSight-Snake
