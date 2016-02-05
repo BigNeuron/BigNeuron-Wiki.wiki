@@ -16,7 +16,7 @@ Special library dependency: NO
 
 Available for platforms: Windows, Mac, and Linux
 
-Publication(s): Xiao, H. and Peng, H. (2013) APP2: automatic tracing of 3D neuron morphology based on hierarchical pruning of a gray-weighted image distance-tree, Bioinformatics, 29, 1448-1454.
+Publication(s): Xiao, H. and Peng, H. (2013) APP2: automatic tracing of 3D neuron morphology based on hierarchical pruning of a gray-weighted image distance-tree, Bioinformatics, 29, 1448-1454. (http://home.penglab.com/papersall/docpdf/2013_BIOINFO_app2.pdf)
 
 ### (2) APP1
 
@@ -28,7 +28,7 @@ Special library dependency: NO
 
 Available for platforms: Windows, Mac, and Linux
 
-Publication(s): Peng, H., Long, F. and Myers, G. (2011) Automatic 3D neuron tracing using all-path pruning, Bioinformatics, 27, i239-i247.
+Publication(s): Peng, H., Long, F. and Myers, G. (2011) Automatic 3D neuron tracing using all-path pruning, Bioinformatics, 27, i239-i247. (http://home.penglab.com/papersall/docpdf/2011_Bioinfo_ISMB_allpathpruning.pdf)
 
 ### (3) Advantra
 
@@ -114,7 +114,7 @@ Available for platforms: Mac, and Linux
 
 Comments: Follow the instruction in the README file
 
-Publication(s): Narayanaswamy, A., Wang, Y., & Roysam, B. (2011). 3-D image pre-processing algorithms for improved automated tracing of neuronal arbors. Neuroinformatics, 9(2-3): 219-231. 
+Publication(s): Narayanaswamy, A., Wang, Y., & Roysam, B. (2011). 3-D image pre-processing algorithms for improved automated tracing of neuronal arbors. Neuroinformatics, 9(2-3): 219-231. (http://link.springer.com/article/10.1007%2Fs12021-011-9116-z)
 
 ### (10) LCMBoost 
 
@@ -138,7 +138,7 @@ Special library dependency: NO
 
 Available for platforms: Windows, Mac, and Linux
 
-Publication(s): Wu, J., et al. (2014) 3D BrainCV: Simultaneous visualization and analysis of cells and capillaries in a whole mouse brain with one-micron voxel resolution, NeuroImage, 87, 199-208.
+Publication(s): Wu, J., et al. (2014) 3D BrainCV: Simultaneous visualization and analysis of cells and capillaries in a whole mouse brain with one-micron voxel resolution, NeuroImage, 87, 199-208. (http://www.sciencedirect.com/science/article/pii/S1053811913010598)
 
 ### (12) MST: simple
 
@@ -162,7 +162,7 @@ Special library dependency: NO
 
 Available for platforms: Mac, and Linux
 
-Publication(s): Lee, P. C., Chuang, C. C., Chiang, A. S., & Ching, Y. T. (2012). High-throughput computer method for 3d neuronal structure reconstruction from the image stack of the Drosophila brain and its applications. PLoS Comput Biol, 8(9), e1002658.
+Publication(s): Lee, P. C., Chuang, C. C., Chiang, A. S., & Ching, Y. T. (2012). High-throughput computer method for 3d neuronal structure reconstruction from the image stack of the Drosophila brain and its applications. PLoS Comput Biol, 8(9), e1002658. (http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1002658)
 
 ### (14) nctuTW_GD
 
@@ -198,7 +198,7 @@ Special library dependency: NO
 
 Available for platforms: Mac, and Linux
 
-Publication(s): Quan, T., Zhou, H., Li, J., Li, S., Li, A., Li, Y., ... & Zeng, S. (2016). NeuroGPS-Tree: automatic reconstruction of large-scale neuronal populations with dense neurites. Nature methods, 13(1), 51-54.
+Publication(s): Quan, T., Zhou, H., Li, J., Li, S., Li, A., Li, Y., ... & Zeng, S. (2016). NeuroGPS-Tree: automatic reconstruction of large-scale neuronal populations with dense neurites. Nature methods, 13(1), 51-54. (http://www.nature.com/nmeth/journal/v13/n1/abs/nmeth.3662.html)
 
 ### (17) NeuroStalker
 
@@ -234,7 +234,7 @@ Special library dependency: Need shared libraies: /v3d_external/v3d_main/common_
 
 Available for platforms: Mac, and Linux
 
-Publication(s): Zhao, T., Xie, J., Amat, F., Clack, N., Ahammad, P., Peng, H., Long, F., & Myers, E. (2011). Automated reconstruction of neuronal morphology based on local geometrical and global structural models. Neuroinformatics, 9(2-3): 247-261. 
+Publication(s): Zhao, T., Xie, J., Amat, F., Clack, N., Ahammad, P., Peng, H., Long, F., & Myers, E. (2011). Automated reconstruction of neuronal morphology based on local geometrical and global structural models. Neuroinformatics, 9(2-3): 247-261. (http://link.springer.com/article/10.1007%2Fs12021-011-9120-3)
 
 Comment: Follow the instruction in the README file
 
@@ -296,7 +296,7 @@ Special library dependency: NO
 
 Available for platforms: Currently unavailable for release due to extremely slow running speed. 
 
-Publication(s): Bas, E., & Erdogmus, D. (2011). Principal curves as skeletons of tubular objects: locally characterizing the structures of axons. Neuroinformatics, 9(2-3): 181-191. 
+Publication(s): Bas, E., & Erdogmus, D. (2011). Principal curves as skeletons of tubular objects: locally characterizing the structures of axons. Neuroinformatics, 9(2-3): 181-191. (http://link.springer.com/article/10.1007%2Fs12021-011-9105-2)
 
 ### (25) PYZH (Matlab)
 
@@ -334,7 +334,7 @@ Special library dependency: NO
 
 Available for platforms: Windows, Mac, and Linux
 
-Publication(s): Yang, J., Gonzalez-Bellido, P.T. and Peng, H. (2013) A distance-field based automatic neuron tracing method, BMC bioinformatics, 14, 93.
+Publication(s): Yang, J., Gonzalez-Bellido, P.T. and Peng, H. (2013) A distance-field based automatic neuron tracing method, BMC bioinformatics, 14, 93. (http://link.springer.com/article/10.1186%2F1471-2105-14-93)
 
 ### (28) SimpleTracing: DT fields
 
@@ -346,7 +346,7 @@ Special library dependency: NO
 
 Available for platforms: Windows, Mac, and Linux
 
-Publication(s): Yang, J., Gonzalez-Bellido, P.T. and Peng, H. (2013) A distance-field based automatic neuron tracing method, BMC bioinformatics, 14, 93.
+Publication(s): Yang, J., Gonzalez-Bellido, P.T. and Peng, H. (2013) A distance-field based automatic neuron tracing method, BMC bioinformatics, 14, 93. (http://link.springer.com/article/10.1186%2F1471-2105-14-93)
 
 ### (29) SimpleTracing: ray tracer
 
@@ -358,7 +358,7 @@ Special library dependency: NO
 
 Available for platforms: Windows, Mac, and Linux
 
-Publication(s): Yang, J., Gonzalez-Bellido, P.T. and Peng, H. (2013) A distance-field based automatic neuron tracing method, BMC bioinformatics, 14, 93.
+Publication(s): Yang, J., Gonzalez-Bellido, P.T. and Peng, H. (2013) A distance-field based automatic neuron tracing method, BMC bioinformatics, 14, 93. (http://link.springer.com/article/10.1186%2F1471-2105-14-93)
 
 ### (30) SmartTracing 
 
@@ -370,7 +370,7 @@ Special library dependency: NO
 
 Available for platforms: Windows, Mac, and Linux
 
-Publication(s): Chen, H., Xiao, H., Liu, T., & Peng, H. (2015). SmartTracing: self-learning-based neuron reconstruction. Brain Informatics, 2(3), 135-144.
+Publication(s): Chen, H., Xiao, H., Liu, T., & Peng, H. (2015). SmartTracing: self-learning-based neuron reconstruction. Brain Informatics, 2(3), 135-144. (http://link.springer.com/article/10.1007%2Fs40708-015-0018-y)
 
 ### (31) TReMAP
 
@@ -382,4 +382,4 @@ Special library dependency: NO
 
 Available for platforms: Windows, Mac, and Linux
 
-Publication(s): Zhou, Z., Liu, X., Long, B., & Peng, H. (2016). TReMAP: Automatic 3D neuron reconstruction based on tracing, reverse mapping and assembling of 2D projections. Neuroinformatics, 14(1), 41-50.
+Publication(s): Zhou, Z., Liu, X., Long, B., & Peng, H. (2016). TReMAP: Automatic 3D neuron reconstruction based on tracing, reverse mapping and assembling of 2D projections. Neuroinformatics, 14(1), 41-50. (http://home.penglab.com/papersall/docpdf/2015_Neuroinfo_TReMAP.pdf)
