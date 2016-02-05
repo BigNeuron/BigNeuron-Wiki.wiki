@@ -116,31 +116,19 @@ Comments: Follow the instruction in the README file
 
 Publication(s): Narayanaswamy, A., Wang, Y., & Roysam, B. (2011). 3-D image pre-processing algorithms for improved automated tracing of neuronal arbors. Neuroinformatics, 9(2-3): 219-231. 
 
-### (10) LCMBoost (Multiscale Enhanced)
+### (10) LCMBoost 
 
 Source code location: /vaa3d_tools/bigneuron_ported/LinGU/LCM_boost
 
 Output reconstruction suffix: *_LCMboost.swc
 
-Special library dependency: "Need shared libraies under /vaa3d_tools/bigneuron_ported/LinGU/LCM_boost/lib_centos, including libopencv_core.so, libopencv_core.so.3.0.0, libopencv_imgproc.so.3.0, libopencv_ml.so, libopencv_ml.so.3.0.0, libopencv_core.so.3.0, libopencv_imgproc.so, libopencv_imgproc.so.3.0.0, libopencv_ml.so.3.0
+Special library dependency: Need shared libraies under /vaa3d_tools/bigneuron_ported/LinGU/LCM_boost/lib_centos, including libopencv_core.so, libopencv_core.so.3.0.0, libopencv_imgproc.so.3.0, libopencv_ml.so, libopencv_ml.so.3.0.0, libopencv_core.so.3.0, libopencv_imgproc.so, libopencv_imgproc.so.3.0.0, libopencv_ml.so.3.0
 
 Available for platforms: Linux
 
 Publication(s): (under review)
 
-### (11) LCMBoost (Reg)
-
-Source code location:
-
-Output reconstruction suffix:
-
-Special library dependency: NO
-
-Available for platforms: Windows, Mac, and Linux
-
-Publication(s): (under review)
-
-### (12) MOST ray tracer
+### (11) MOST ray tracer
 
 Source code location: /vaa3d_tools/released_plugins/v3d_plugins/neurontracing_MOST
 
@@ -152,7 +140,7 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s): Wu, J., et al. (2014) 3D BrainCV: Simultaneous visualization and analysis of cells and capillaries in a whole mouse brain with one-micron voxel resolution, NeuroImage, 87, 199-208.
 
-### (13) MST: simple
+### (12) MST: simple
 
 Source code location: /vaa3d_tools/hackathon/zhi/neurontracing_mst
 
@@ -164,7 +152,7 @@ Available for platforms: Mac, and Linux
 
 Publication(s): NA
 
-### (14) nctuTW
+### (13) nctuTW
 
 Source code location: /vaa3d_tools/bigneuron_ported/ytc/nctuTW
 
@@ -176,7 +164,7 @@ Available for platforms: Mac, and Linux
 
 Publication(s): Lee, P. C., Chuang, C. C., Chiang, A. S., & Ching, Y. T. (2012). High-throughput computer method for 3d neuronal structure reconstruction from the image stack of the Drosophila brain and its applications. PLoS Comput Biol, 8(9), e1002658.
 
-### (15) nctuTW_GD
+### (14) nctuTW_GD
 
 Source code location: /vaa3d_tools/bigneuron_ported/ytc/nctuTW_tips
 
@@ -188,7 +176,7 @@ Available for platforms: Mac, and Linux
 
 Publication(s): NA
 
-### (16) NeuronChaser
+### (15) NeuronChaser
 
 Source code location: /vaa3d_tools/bigneuron_ported/miroslav_r/NeuronChaser
 
@@ -200,7 +188,7 @@ Available for platforms: Linux
 
 Publication(s): NA
 
-### (17) NeuronGPS
+### (16) NeuronGPS
 
 Source code location: /vaa3d_tools/bigneuron_ported/zhouhang_hust/NeuroGPSTree
 
@@ -212,7 +200,7 @@ Available for platforms: Mac, and Linux
 
 Publication(s): Quan, T., Zhou, H., Li, J., Li, S., Li, A., Li, Y., ... & Zeng, S. (2016). NeuroGPS-Tree: automatic reconstruction of large-scale neuronal populations with dense neurites. Nature methods, 13(1), 51-54.
 
-### (18) NeuroStalker
+### (17) NeuroStalker
 
 Source code location: /vaa3d_tools/bigneuron_ported/siqi/stalker_v3d
 
@@ -224,7 +212,7 @@ Available for platforms: Mac, and Linux
 
 Publication(s): NA
 
-### (19) NeuTu
+### (18) NeuTu
 
 Source code location: /vaa3d_tools/bigneuron_ported/ting_dezhe/neutu_autotrace
 
@@ -236,7 +224,7 @@ Available for platforms: Mac, and Linux
 
 Publication(s): NA
 
-### (20) neuTube
+### (19) neuTube
 
 Source code location: /vaa3d_tools/hackathon/ting_neutube/neutube_v2
 
@@ -250,7 +238,7 @@ Publication(s): Zhao, T., Xie, J., Amat, F., Clack, N., Ahammad, P., Peng, H., L
 
 Comment: Follow the instruction in the README file
 
-### (21) NTUST Ensemble Basic
+### (20) NTUST Ensemble Basic
 
 Source code location: /vaa3d_tools/bigneuron_ported/chingwei/EnsembleNeuronTracer
 
@@ -262,19 +250,19 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s): NA
 
-### (22) NTUST Ensemble V1
+### (21) NTUST Ensemble V1
 
-Source code location:
+Source code location: /vaa3d_tools/bigneuron_ported/chingwei/CWlab_method1_version1
 
-Output reconstruction suffix: 
+Output reconstruction suffix: *_Cwlab_ver1.swc
 
 Special library dependency: NO
 
-Available for platforms: Windows, Mac, and Linux
+Available for platforms: Mac, and Linux
 
-Publication(s):
+Publication(s): NA
 
-### (23) NTUST Ensemble V2N
+### (22) NTUST Ensemble V2N
 
 Source code location: /vaa3d_tools/bigneuron_ported/chingwei/EnsembleNeuronTracerV2n
 
@@ -286,7 +274,7 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s): NA
 
-### (24) NTUST Ensemble V2S
+### (23) NTUST Ensemble V2S
 
 Source code location: /vaa3d_tools/bigneuron_ported/chingwei/EnsembleNeuronTracerV2s
 
@@ -298,11 +286,11 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s): NA
 
-### (25) PSF
+### (24) PSF
 
-Source code location:
+Source code location: /vaa3d_tools/hackathon/zhi/PSF_tracing
 
-Output reconstruction suffix: *.swc
+Output reconstruction suffix: NA
 
 Special library dependency: NO
 
@@ -310,7 +298,7 @@ Available for platforms: Currently unavailable for release due to extremely slow
 
 Publication(s): Bas, E., & Erdogmus, D. (2011). Principal curves as skeletons of tubular objects: locally characterizing the structures of axons. Neuroinformatics, 9(2-3): 181-191. 
 
-### (26) PYZH (Matlab)
+### (27) PYZH (Matlab)
 
 Source code location: /vaa3d_tools/bigneuron_ported/pengyu_zhihao/3DTraceSWC/ 
 
@@ -322,7 +310,7 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s): NA
 
-### (27) Rivulet
+### (28) Rivulet
 
 Source code location: /vaa3d_tools/bigneuron_ported/siqi/rivuletv3d
 
@@ -336,7 +324,7 @@ Publication(s): Liu, S. (2016) ISBI'2016. (in press)
 
 Comments: On CentOS, it needs gcc 4.8.x to build
 
-### (28) SimpleTracing: DFS
+### (29) SimpleTracing: DFS
 
 Source code location: /vaa3d_tools/released_plugins/v3d_plugins/neurontracing_simpletracing
 
@@ -348,7 +336,7 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s): Yang, J., Gonzalez-Bellido, P.T. and Peng, H. (2013) A distance-field based automatic neuron tracing method, BMC bioinformatics, 14, 93.
 
-### (29) SimpleTracing: DT fields
+### (30) SimpleTracing: DT fields
 
 Source code location: /vaa3d_tools/released_plugins/v3d_plugins/neurontracing_simpletracing
 
@@ -360,7 +348,7 @@ Available for platforms: Windows, Mac, and Linux
 
 Publication(s): Yang, J., Gonzalez-Bellido, P.T. and Peng, H. (2013) A distance-field based automatic neuron tracing method, BMC bioinformatics, 14, 93.
 
-### (30) SimpleTracing: ray tracer
+### (31) SimpleTracing: ray tracer
 
 Source code location: /vaa3d_tools/released_plugins/v3d_plugins/neurontracing_simpletracing
 
