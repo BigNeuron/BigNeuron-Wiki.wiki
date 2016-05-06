@@ -393,3 +393,5 @@ Output reconstruction suffix: *_ENT.swc
 Special library dependency: NO
 
 Available for platforms: Linux
+
+Publication(s): NA
