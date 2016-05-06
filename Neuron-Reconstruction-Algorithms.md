@@ -32,7 +32,7 @@ Publication(s): Peng, H., Long, F. and Myers, G. (2011) Automatic 3D neuron trac
 
 ### (3) Advantra
 
-Source code location: /vaa3d_tools/bigneuron_ported/miroslav_r/Advantra
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/bigneuron_miroslav_r_Advantra
 
 Output reconstruction suffix: *_Advantra.swc
 
@@ -44,7 +44,7 @@ Publication(s): NA
 
 ### (4) Axis Analyzer
 
-Source code location: /vaa3d_tools/bigneuron_ported/jiezhou/recon_3d_thin_v1
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/bigneuron_jiezhou_recon_3d_thin_v1
 
 Output reconstruction suffix: *_axis_analyzer.swc
 
@@ -56,7 +56,7 @@ Publication(s): NA
 
 ### (5) BJUT Fast Marching Spanning Tree
 
-Source code location: /vaa3d_tools/bigneuron_ported/zhijiang_zn_bjut/fastmarching_spanningtree_vaa3d
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/bigneuron_zhijiang_zn_bjut_fastmarching_spanningtree_vaa3d
 
 Output reconstruction suffix: *_fastmarching_spanningtree.swc
 
@@ -68,7 +68,7 @@ Publication(s): NA
 
 ### (6) BJUT MST: Mean-shift seeds
 
-Source code location: /vaa3d_tools/bigneuron_ported/zhijiang_zn_bjut/MeanshiftSpanningtree
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/bigneuron_zhijiang_zn_bjut_MeanshiftSpanningtree
 
 Output reconstruction suffix: *_meanshift.swc
 
@@ -80,7 +80,7 @@ Publication(s): NA
 
 ### (7) ENT
 
-Source code location: /vaa3d_tools/bigneuron_ported/chingwei/ENT
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/bigneuron_chingwei_ENT
 
 Output reconstruction suffix: *_ENT.swc
 
@@ -92,7 +92,7 @@ Publication(s): NA
 
 ### (8) EPFL center line + Allen MST
 
-Source code location: /vaa3d_tools/bigneuron_ported/AmosSironi_PrzemyslawGlowacki/RegMST_tracing_plugin
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/bigneuron_AmosSironi_PrzemyslawGlowacki_RegMST_tracing_plugin
 
 Output reconstruction suffix: *_tubularity_model_S.v3draw_MST_Tracing_Ws_21_th_170.swc
 
@@ -104,7 +104,7 @@ Publication(s): NA
 
 ### (9) FarSight Snake
 
-Source code location: /vaa3d_tools/hackathon/zhi/snake_tracing
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/bigneuron_zz_snake_tracing
 
 Output reconstruction suffix: *_snake.swc
 
@@ -118,7 +118,7 @@ Publication(s): Narayanaswamy, A., Wang, Y., & Roysam, B. (2011). 3-D image pre-
 
 ### (10) LCMBoost 
 
-Source code location: /vaa3d_tools/bigneuron_ported/LinGU/LCM_boost
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/bigneuron_LinGU_LCM_boost
 
 Output reconstruction suffix: *_LCMboost.swc
 
@@ -142,7 +142,7 @@ Publication(s): Wu, J., et al. (2014) 3D BrainCV: Simultaneous visualization and
 
 ### (12) MST: simple
 
-Source code location: /vaa3d_tools/hackathon/zhi/neurontracing_mst
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/bigneuron_zz_neurontracing_mst
 
 Output reconstruction suffix: *_MST_Tracing.swc
 
@@ -154,7 +154,7 @@ Publication(s): NA
 
 ### (13) nctuTW
 
-Source code location: /vaa3d_tools/bigneuron_ported/ytc/nctuTW
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/bigneuron_ytc_nctuTW
 
 Output reconstruction suffix: *_nctuTW.swc
 
@@ -166,7 +166,7 @@ Publication(s): Lee, P. C., Chuang, C. C., Chiang, A. S., & Ching, Y. T. (2012).
 
 ### (14) nctuTW_GD
 
-Source code location: /vaa3d_tools/bigneuron_ported/ytc/nctuTW_tips
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/bigneuron_ytc_zz_nctuTW_tips
 
 Output reconstruction suffix: *_nctuTW_GD.swc
 
@@ -178,7 +178,7 @@ Publication(s): NA
 
 ### (15) NeuronChaser
 
-Source code location: /vaa3d_tools/bigneuron_ported/miroslav_r/NeuronChaser
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/bigneuron_miroslav_r_NeuronChaser
 
 Output reconstruction suffix: *_NeuronChaser.swc
 
@@ -190,7 +190,7 @@ Publication(s): NA
 
 ### (16) NeuronGPS
 
-Source code location: /vaa3d_tools/bigneuron_ported/zhouhang_hust/NeuroGPSTree
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/bigneuron_zhouhang_hust_NeuroGPSTree
 
 Output reconstruction suffix: *_NeuroGPSTree.swc
 
@@ -202,7 +202,7 @@ Publication(s): Quan, T., Zhou, H., Li, J., Li, S., Li, A., Li, Y., ... & Zeng, 
 
 ### (17) NeuroStalker
 
-Source code location: /vaa3d_tools/bigneuron_ported/siqi/stalker_v3d
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/bigneuron_siqi_stalker_v3d
 
 Output reconstruction suffix: *_NeuroStalker.swc
 
@@ -214,7 +214,7 @@ Publication(s): NA
 
 ### (18) NeuTu
 
-Source code location: /vaa3d_tools/bigneuron_ported/ting_dezhe/neutu_autotrace
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/bigneuron_ting_dezhe_neutu_autotrace
 
 Output reconstruction suffix: *_neutu_autotrace.swc
 
@@ -226,7 +226,7 @@ Publication(s): NA
 
 ### (19) neuTube
 
-Source code location: /vaa3d_tools/hackathon/ting_neutube/neutube_v2
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/bigneuron_ting_neutube
 
 Output reconstruction suffix: *_neutube.swc
 
@@ -240,7 +240,7 @@ Comment: Follow the instruction in the README file
 
 ### (20) NTUST Ensemble Basic
 
-Source code location: /vaa3d_tools/bigneuron_ported/chingwei/EnsembleNeuronTracer
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/bigneuron_chingwei_EnsembleNeuronTracerBasic
 
 Output reconstruction suffix: *_EnsembleNeuronTracerBasic.swc
 
@@ -252,7 +252,7 @@ Publication(s): NA
 
 ### (21) NTUST Ensemble V1
 
-Source code location: /vaa3d_tools/bigneuron_ported/chingwei/CWlab_method1_version1
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/bigneuron_chingwei_CWlab_method1_version1
 
 Output reconstruction suffix: *_Cwlab_ver1.swc
 
@@ -276,7 +276,7 @@ Publication(s): NA
 
 ### (23) NTUST Ensemble V2S
 
-Source code location: /vaa3d_tools/bigneuron_ported/chingwei/EnsembleNeuronTracerV2s
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/bigneuron_chingwei_EnsembleNeuronTracerV2n
 
 Output reconstruction suffix: *_EnsembleNeuronTracerV2s.swc
 
@@ -288,7 +288,7 @@ Publication(s): NA
 
 ### (24) PSF
 
-Source code location: /vaa3d_tools/hackathon/zhi/PSF_tracing
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/bigneuron_zz_PSF_tracing
 
 Output reconstruction suffix: NA
 
@@ -300,7 +300,7 @@ Publication(s): Bas, E., & Erdogmus, D. (2011). Principal curves as skeletons of
 
 ### (25) PYZH (Matlab)
 
-Source code location: /vaa3d_tools/bigneuron_ported/pengyu_zhihao/3DTraceSWC/ 
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/bigneuron_pengyu_zhihao_3DTraceSWC
 
 Output reconstruction suffix: *_pyzh.swc
 
@@ -312,7 +312,7 @@ Publication(s): NA
 
 ### (26) Rivulet
 
-Source code location: /vaa3d_tools/bigneuron_ported/siqi/rivuletv3d
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/bigneuron_siqi_rivuletv3d
 
 Output reconstruction suffix: *_Rivulet.swc
 
@@ -374,7 +374,7 @@ Publication(s): Chen, H., Xiao, H., Liu, T., & Peng, H. (2015). SmartTracing: se
 
 ### (31) TReMAP
 
-Source code location: /vaa3d_tools/hackathon/zhi/neurontracing_mip
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/bigneuron_zz_neurontracing_TReMAP
 
 Output reconstruction suffix: *_XY_3D_TreMap.swc
 
@@ -383,3 +383,13 @@ Special library dependency: NO
 Available for platforms: Windows, Mac, and Linux
 
 Publication(s): Zhou, Z., Liu, X., Long, B., & Peng, H. (2016). TReMAP: Automatic 3D neuron reconstruction based on tracing, reverse mapping and assembling of 2D projections. Neuroinformatics, 14(1), 41-50. (http://home.penglab.com/papersall/docpdf/2015_Neuroinfo_TReMAP.pdf)
+
+### (32) SIGEN 
+
+Source code location: /vaa3d_tools/released_plugins/v3d_plugins/bigneuron_hide_ikeno_SIGEN
+
+Output reconstruction suffix: *_ENT.swc
+
+Special library dependency: NO
+
+Available for platforms: Linux
