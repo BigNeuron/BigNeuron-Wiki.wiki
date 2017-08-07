@@ -388,7 +388,7 @@ Publication(s): Zhou, Z., Liu, X., Long, B., & Peng, H. (2016). TReMAP: Automati
 
 Source code location: /vaa3d_tools/released_plugins/v3d_plugins/bigneuron_hide_ikeno_SIGEN
 
-Output reconstruction suffix: *_ENT.swc
+Output reconstruction suffix: *_SIGEN.swc
 
 Special library dependency: NO
 
